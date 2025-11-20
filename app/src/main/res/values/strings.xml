@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">Iot_Lab1</string>
+    <string name="behind" translatable="false">Більше</string>
+    <string name="ahead" translatable="false">Менше</string>
+    <string name="hit" translatable="false">Відгадано</string>
+    <string name="input_value" translatable="false">Ввести значення</string>
+    <string name="play_more" translatable="false">Зіграти ще</string>
+    <string name="try_to_guess" translatable="false">Відгадайте число (1 - 100)</string>
+    <string name="error" translatable="false">Невірний ввід</string>
+</resources>
